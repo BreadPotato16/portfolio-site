@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Francis Robert Ebarsabal - Junior Programmer and Web Developer Portfolio">
+  <meta name="keywords" content="web developer, programmer, portfolio, JavaScript, Python">
+  <title>Francis Portfolio | Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">Francis</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Header / Hero -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <div class="profile-image-container">
+        <img src="profile.jpg" alt="Francis Robert Ebarsabal" class="profile-img">
+      </div>
+      <h1 id="name"></h1>
+      <p class="hero-subtitle">Junior Programmer | Web Developer</p>
+      <p class="hero-description">Building clean, functional, and engaging web experiences</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="fade-in">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-content">
+      <p class="about-text">
+        I'm a junior programmer passionate about building clean, functional, and engaging web experiences.
+        Currently learning Python and JavaScript while seeking part-time remote opportunities.
+      </p>
+      <p class="about-text">
+        I enjoy transforming complex problems into simple, intuitive, and visually appealing solutions.
+        I mostly do vibe coding experimenting with creative ideas and turning them into functional projects while staying eager to learn and grow. 
+        When I’m not coding, I’m exploring new technologies and sharpening my skills to stay current with the latest web development trends.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="fade-in">
+    <h2 class="section-title">Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-icon">🎮</div>
+        <h3>Dama of Wits</h3>
+        <p>
+          Dama of Wits is a checker‑style game where each capture reveals a riddle. 
+          Players can use special abilities to revive pieces or move backward,
+          making every match a test of both strategy and wit.
+        </p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="https://damaofwits.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn">Live Demo</a>
+          <a href="https://github.com/BreadPotato16/DamaGameofWits" target="_blank" rel="noopener noreferrer" class="btn-secondary">View Code</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-icon">🔤</div>
+        <h3>Debug the Word <span class="badge">In Progress</span></h3>
+        <p>
+          Debug the Word is a fast, programmer‑themed word scramble game. 
+          Unscramble coding words, solve puzzles, 
+          and race against time to beat the high score while sharpening your logic and vocabulary.
+        </p>
+        <div class="project-tech">
+          <span class="tech-tag">HTML</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">JavaScript</span>
+        </div>
+        <div class="project-links">
+          <a href="https://debugtheword.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn">Live Demo</a>
+          <a href="https://github.com/BreadPotato16/debugTheword" target="_blank" rel="noopener noreferrer" class="btn-secondary">View Code</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="fade-in">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-container">
+      <div class="skill-item">
+        <div class="skill-icon">🌐</div>
+        <h3>Frontend</h3>
+        <ul class="skill-list">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon">⚙️</div>
+        <h3>Backend</h3>
+        <ul class="skill-list">
+          <li>Python <span class="learning">(learning)</span></li>
+        </ul>
+      </div>
+      <div class="skill-item">
+        <div class="skill-icon">🛠️</div>
+        <h3>Tools</h3>
+        <ul class="skill-list">
+          <li>Git & GitHub</li>
+          <li>VS Code</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="fade-in">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="contact-intro">I'm always open to discussing new opportunities and interesting projects.</p>
+    <div class="contact-grid">
+      <a href="mailto:ebarsabalfrancis@gmail.com" class="contact-card">
+        <div class="contact-icon">
+          <img src="mail.png" alt="Email" class="contact-icon-img">
+        </div>
+        <h3>Email</h3>
+        <p>ebarsabalfrancis@gmail.com</p>
+      </a>
+      <a href="https://github.com/BreadPotato16" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <div class="contact-icon">
+          <img src="github.png" alt="GitHub" class="contact-icon-img">
+        </div>
+        <h3>GitHub</h3>
+        <p>github.com/BreadPotato16</p>
+      </a>
+      <a href="https://www.onlinejobs.ph/jobseekers/info/4675613" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <div class="contact-icon">
+          <img src="oj-logo-no-text.png" alt="OnlineJobs.ph" class="contact-icon-img">
+        </div>
+        <h3>OnlineJobs.ph</h3>
+        <p>View Profile</p>
+      </a>
+      <a href="https://t.me/BreadPotato" target="_blank" rel="noopener noreferrer" class="contact-card">
+        <div class="contact-icon">
+          <img src="telegram.png" alt="Telegram" class="contact-icon-img">
+        </div>
+        <h3>Telegram</h3>
+        <p>@BreadPotato</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Francis Robert Ebarsabal. All rights reserved.</p>
+    <p class="footer-note">Built with HTML, CSS, and JavaScript</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
